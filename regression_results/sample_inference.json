@@ -1,0 +1,9 @@
+{
+    "actual_median_house_value": 100000.0,
+    "predictions": {
+        "Batch GD - Linear": 111154.40195024115,
+        "SGD - Linear": 107337.56030111217,
+        "Batch GD - L1": 111102.55314217346,
+        "SGD - L1": 107345.58459435035
+    }
+}
