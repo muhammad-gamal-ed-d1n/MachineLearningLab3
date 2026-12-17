@@ -1,0 +1,30 @@
+{
+    "random_state": 42,
+    "split": {
+        "train": 0.7,
+        "validation": 0.15,
+        "test": 0.15
+    },
+    "target_column": "Median_House_Value",
+    "numeric_features": [
+        "Median_Income",
+        "Median_Age",
+        "Tot_Rooms",
+        "Tot_Bedrooms",
+        "Population",
+        "Households",
+        "Latitude",
+        "Longitude",
+        "Distance_to_coast",
+        "Distance_to_LA",
+        "Distance_to_SanDiego",
+        "Distance_to_SanJose",
+        "Distance_to_SanFrancisco"
+    ],
+    "selected_sgd_learning_rate_linear": 0.001,
+    "selected_alpha_batch_l1": 0.001,
+    "selected_alpha_sgd_l1": 0.001,
+    "selected_learning_rate_sgd_l1": 0.001,
+    "epochs": 1000,
+    "l1_objective": "mean((y_hat-y)^2) + alpha * sum(abs(feature_weights))"
+}
